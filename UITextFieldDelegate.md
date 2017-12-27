@@ -1,0 +1,1 @@
+See http://sourcefreeze.com/uitextfield-and-uitextfield-delegate-in-swift/ for a description of the methods in this delegate.
