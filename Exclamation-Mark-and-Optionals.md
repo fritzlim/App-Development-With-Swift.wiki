@@ -6,5 +6,6 @@ https://www.google.com.sg/search?q=swift+unwrap+optional+string&oq=swift+unwrat&
 
 
 **Unwrapping optionals**
+
 See https://stackoverflow.com/questions/24034483/what-is-an-unwrapped-value-in-swift.
 Taken from https://www.google.com.sg/search?q=swift+unwrapping+with+!.
